@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407544102396",
+    "project_id": "deendari-3f51c",
+    "storage_bucket": "deendari-3f51c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407544102396:android:ad5a04f0f95473bdf70679",
+        "android_client_info": {
+          "package_name": "com.deendariuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCphXSa41Oa1J5B2ePyIEmOJJclcsZQSLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
